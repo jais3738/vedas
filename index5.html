@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ancient World of Vedic Glory</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--bhagwa:#e67e22;
+--deep:#4b1f0e;
+--gold:#d4af37;
+--cream:#fdf6e3;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Cinzel', serif;
+background:var(--cream);
+color:var(--deep);
+overflow-x:hidden;
+}
+
+/* HEADER */
+header{
+position:fixed;
+width:100%;
+padding:20px 60px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+transition:0.4s;
+}
+
+header.scrolled{
+background:rgba(255,255,255,0.85);
+backdrop-filter:blur(10px);
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+header h2{
+color:var(--deep);
+}
+
+nav a{
+margin:0 15px;
+text-decoration:none;
+color:var(--deep);
+font-weight:600;
+transition:0.3s;
+}
+
+nav a:hover{
+color:var(--bhagwa);
+}
+
+.btn{
+background:var(--bhagwa);
+color:white;
+padding:10px 20px;
+border-radius:30px;
+text-decoration:none;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(253,246,227,0.8),rgba(253,246,227,0.8)),
+url('https://images.unsplash.com/photo-1598514982390-2e07f3a6e2f5?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding-top:100px;
+position:relative;
+}
+
+/* Light glow */
+.hero::after{
+content:"";
+position:absolute;
+width:100%;
+height:100%;
+background:radial-gradient(circle at center, rgba(212,175,55,0.4), transparent 60%);
+animation:glow 6s infinite alternate;
+}
+
+@keyframes glow{
+from{opacity:0.4;}
+to{opacity:0.9;}
+}
+
+.hero-content{
+z-index:2;
+max-width:900px;
+animation:fadeIn 2s ease;
+}
+
+.hero h1{
+font-size:4rem;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:1.3rem;
+margin-bottom:30px;
+}
+
+.om{
+font-size:90px;
+color:var(--bhagwa);
+text-shadow:0 0 30px var(--gold);
+animation:float 4s infinite ease-in-out;
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-20px);}
+100%{transform:translateY(0);}
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(30px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+/* PARALLAX SECTION */
+.parallax{
+height:80vh;
+background-attachment:fixed;
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+text-align:center;
+font-size:2rem;
+font-weight:bold;
+}
+
+/* CONTENT SECTION */
+.section{
+padding:100px 80px;
+text-align:center;
+}
+
+.section h2{
+font-size:3rem;
+margin-bottom:30px;
+color:var(--bhagwa);
+}
+
+/* FOOTER */
+footer{
+background:var(--deep);
+color:white;
+text-align:center;
+padding:40px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+.hero h1{font-size:2.5rem;}
+.section{padding:60px 20px;}
+nav{display:none;}
+}
+
+
+:root{
+--bhagwa:#ff7b00;
+--deep:#8b2e00;
+--gold:#ffd700;
+--cream:#fff3e0;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+font-family:'Tiro Devanagari Hindi', serif;
+background:var(--cream);
+color:#4a2c2a;
+overflow-x:hidden;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(255,243,224,0.85),rgba(255,243,224,0.85)),
+url('https://images.unsplash.com/photo-1603553329474-99c38f4d1baf?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+position:relative;
+}
+
+/* Light Rays Effect */
+.hero::after{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:radial-gradient(circle at 50% 20%, rgba(255,215,0,0.4), transparent 60%);
+animation:shine 6s infinite alternate;
+}
+
+@keyframes shine{
+from{opacity:0.5;}
+to{opacity:0.9;}
+}
+
+.overlay{
+background:rgba(255,255,255,0.55);
+backdrop-filter:blur(15px);
+padding:60px;
+border-radius:30px;
+box-shadow:0 0 60px rgba(255,140,0,0.4);
+z-index:2;
+max-width:900px;
+}
+
+.om{
+font-size:80px;
+color:var(--bhagwa);
+text-shadow:0 0 20px var(--gold);
+animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-15px);}
+100%{transform:translateY(0);}
+}
+
+h1{
+font-size:3rem;
+margin:20px 0;
+color:var(--deep);
+}
+
+.mantra{
+font-size:1.3rem;
+line-height:2;
+margin:30px 0;
+}
+
+.btn{
+padding:15px 40px;
+background:linear-gradient(45deg,var(--bhagwa),var(--deep));
+border:none;
+border-radius:40px;
+color:white;
+font-size:1.1rem;
+cursor:pointer;
+box-shadow:0 8px 30px rgba(255,123,0,0.5);
+transition:0.4s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+}
+
+/* SECOND SECTION */
+.section{
+padding:100px 20px;
+background:linear-gradient(to bottom,var(--cream),#ffe0b2);
+text-align:center;
+}
+
+.section h2{
+font-size:2.5rem;
+margin-bottom:20px;
+color:var(--deep);
+}
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:40px;
+margin-top:50px;
+}
+
+.card{
+background:white;
+padding:40px;
+width:320px;
+border-radius:25px;
+box-shadow:0 15px 40px rgba(0,0,0,0.15);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-15px);
+}
+
+footer{
+background:var(--deep);
+color:white;
+padding:25px;
+text-align:center;
+}
+
+/* Responsive */
+@media(max-width:768px){
+.overlay{padding:30px;}
+h1{font-size:2rem;}
+.cards{flex-direction:column;}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Gayatri Mantra -->
+<audio id="gayatri" loop>
+<source src="images/Gayatri-Mantra.mp3" type="audio/mpeg">
+</audio>
+
+<header id="header">
+<h2>🛕 Vedic Glory</h2>
+<nav>
+<a href="#about">About</a>
+<a href="#heritage">Heritage</a>
+<a href="#sadhana">Sadhana</a>
+<a href="#">Blog</a>
+<a href="#" class="btn">Download App</a>
+</nav>
+</header>
+
+<!-- <section class="hero" style="background-image:url('images/3.png');">-->
+<section class="hero">
+<div class="hero-content">
+<div class="om">ॐ</div>
+<h1>Welcome to the Ancient World of Vedic Glory</h1>
+<p>Experience the eternal heritage, sacred temples and divine wisdom of Bharat.</p>
+<a href="#" class="btn" onclick="playMantra()">🔔 Enter the Divine</a>
+</div>
+</section>
+
+<section class="parallax" style="background-image:url('images/3.png');">
+Sacred Temples of Bharat
+</section>
+
+<section class="section" id="about">
+<h2>Vedic Knowledge</h2>
+<p>The Vedas illuminate the path of truth, wisdom and spiritual awakening.</p>
+</section>
+
+<section class="parallax" style="background-image:url('images/3.jpg');">
+Sacred Yagya & Rituals
+</section>
+
+<section class="section" id="sadhana">
+<h2>Gayatri Mantra Sadhana</h2>
+<p>
+ॐ भूर्भुवः स्वः। तत्सवितुर्वरेण्यं।  
+भर्गो देवस्य धीमहि। धियो यो नः प्रचोदयात्॥
+</p>
+</section>
+
+<!-- Gayatri Mantra Audio -->
+<audio id="gayatri" loop>
+<source src="assets/audio/gayatri-mantra.mp3" type="audio/mpeg">
+</audio>
+
+<section class="hero">
+<div class="overlay">
+<div class="om">ॐ</div>
+<h1>गायत्री मंत्र साधना</h1>
+
+<div class="mantra">
+ॐ भूर्भुवः स्वः।<br>
+तत्सवितुर्वरेण्यं।<br>
+भर्गो देवस्य धीमहि।<br>
+धियो यो नः प्रचोदयात्॥
+</div>
+
+<button class="btn" onclick="playMantra()">🔔 मंत्र प्रारंभ करें</button>
+</div>
+</section>
+
+<section class="section">
+<h2>सनातन संस्कृति की दिव्य विरासत</h2>
+<p>हमारी प्राचीन सभ्यता, वेदों का ज्ञान और आध्यात्मिक ऊर्जा का अनुभव करें।</p>
+
+<div class="cards">
+<div class="card">
+<h3>🛕 प्राचीन मंदिर</h3>
+<p>भारत की स्थापत्य कला और आध्यात्मिक शक्ति का प्रतीक।</p>
+</div>
+
+<div class="card">
+<h3>📜 वेद एवं उपनिषद</h3>
+<p>जीवन, ज्ञान और आत्मा की शाश्वत शिक्षा।</p>
+</div>
+
+<div class="card">
+<h3>🔥 ध्यान और साधना</h3>
+<p>आत्मिक शांति और दिव्य ऊर्जा का मार्ग।</p>
+</div>
+</div>
+</section>
+
+<footer>
+© 2026 Ancient World of Vedic Glory | Sanatan Heritage 🧡
+</footer>
+
+<script>
+window.addEventListener("scroll",function(){
+document.getElementById("header").classList.toggle("scrolled",window.scrollY>50);
+});
+
+function playMantra(){
+document.getElementById("gayatri").play();
+}
+</script>
+
+</body>
+</html>
